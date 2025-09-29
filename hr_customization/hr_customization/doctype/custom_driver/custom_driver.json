@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "autoname": "format:DRIVER-{####}",
+ "creation": "2025-09-29 11:30:01.881430",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "driver_name",
+  "driver_id",
+  "column_break_cztr",
+  "date_of_birth",
+  "license_number",
+  "vehicles_section",
+  "authorized_vehicles"
+ ],
+ "fields": [
+  {
+   "fieldname": "driver_id",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Driver ID"
+  },
+  {
+   "fieldname": "column_break_cztr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "driver_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Driver Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of birth"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "License Number"
+  },
+  {
+   "fieldname": "vehicles_section",
+   "fieldtype": "Section Break",
+   "label": "Vehicles"
+  },
+  {
+   "fieldname": "authorized_vehicles",
+   "fieldtype": "Table MultiSelect",
+   "label": "Authorized Vehicles",
+   "options": "Custom Authorized Vehicles",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-29 11:41:07.912337",
+ "modified_by": "Administrator",
+ "module": "Hr Customization",
+ "name": "Custom Driver",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "driver_name"
+}
