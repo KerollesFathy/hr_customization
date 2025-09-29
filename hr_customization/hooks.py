@@ -11,15 +11,15 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "hr_customization",
-# 		"logo": "/assets/hr_customization/logo.png",
-# 		"title": "Hr Customization",
-# 		"route": "/hr_customization",
-# 		"has_permission": "hr_customization.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "hr_customization",
+		"logo": "/assets/hr_customization/logo.png",
+		"title": "HR Customization",
+		"route": "app/custom-hr",
+		"has_permission": "hr_customization.api.has_app_permission",
+	}
+]
 
 # Includes in <head>
 # ------------------
@@ -241,4 +241,3 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
